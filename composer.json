@@ -1,0 +1,20 @@
+{
+  "name": "santos-brandon/mvc-refactor",
+  "description": "MVC refactored School Encoding Module",
+  "type": "project",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Brandon Santos",
+      "email": "brandon@example.com"
+    }
+  ],
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  }
+}
